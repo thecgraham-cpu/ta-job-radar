@@ -86,61 +86,12 @@
     "lever:spotify": 0
   },
   "initialized": true,
-  "last_digest": "2026-12-18T17:54:47.503352+00:00",
+  "last_digest": "2026-12-19T17:22:43.452716+00:00",
   "last_poll": {
     "remotive": "2026-12-19T14:38:41.867014+00:00"
   },
   "last_scan": "2026-12-19T14:38:41.867014+00:00",
-  "pending": [
-    {
-      "company": "Ashby",
-      "first_seen": "2026-12-18T20:02:41.997876+00:00",
-      "job_id": "as:ashby:2a405d8b-11e8-4337-878a-d11e8ef002c7",
-      "location": "Remote - US",
-      "published_at": "2026-12-18T19:24:43.537+00:00",
-      "salary": "$175,000 - $235,750",
-      "score": 81,
-      "source": "Ashby",
-      "title": "Director of Recruiting Operations Consulting",
-      "url": "https://jobs.ashbyhq.com/Ashby/2a405d8b-11e8-4337-878a-d11e8ef002c7"
-    },
-    {
-      "company": "Anduril",
-      "first_seen": "2026-12-19T02:39:37.855775+00:00",
-      "job_id": "gh:andurilindustries:5331743007",
-      "location": "Remote",
-      "published_at": "",
-      "salary": "",
-      "score": 86,
-      "source": "Greenhouse",
-      "title": "Director of Talent Acquisition, Production Site Operations",
-      "url": "https://boards.greenhouse.io/andurilindustries/jobs/5331743007?gh_jid=5331743007"
-    },
-    {
-      "company": "Anduril",
-      "first_seen": "2026-12-19T02:39:37.855775+00:00",
-      "job_id": "gh:andurilindustries:5331739007",
-      "location": "Ashville, Ohio, United States",
-      "published_at": "",
-      "salary": "",
-      "score": 86,
-      "source": "Greenhouse",
-      "title": "Director of Talent Acquisition, Production Site Operations",
-      "url": "https://boards.greenhouse.io/andurilindustries/jobs/5331739007?gh_jid=5331739007"
-    },
-    {
-      "company": "Anduril",
-      "first_seen": "2026-12-19T02:39:37.855775+00:00",
-      "job_id": "gh:andurilindustries:5331703007",
-      "location": "Costa Mesa, California, United States",
-      "published_at": "",
-      "salary": "",
-      "score": 86,
-      "source": "Greenhouse",
-      "title": "Director of Talent Acquisition, Production Site Operations",
-      "url": "https://boards.greenhouse.io/andurilindustries/jobs/5331703007?gh_jid=5331703007"
-    }
-  ],
+  "pending": [],
   "seen": {
     "as:ashby:2a405d8b-11e8-4337-878a-d11e8ef002c7": "2026-12-19T14:38:41.867014+00:00",
     "as:cohere:011f3609-e5f1-4700-8140-f717f39a45b0": "2026-09-30T07:05:41.179337+00:00",
